@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8">
+  <title>ลงทะเบียน</title>
+</head>
+<body>
+  <h1>ลงทะเบียน</h1>
+  <p>สร้างบัญชีใหม่</p>
+
+  <form>
+    <label for="email">ที่อยู่อีเมล</label><br>
+    <input type="email" id="email" placeholder="name@host.com" required><br><br>
+
+    <label for="phone">หมายเลขโทรศัพท์</label><br>
+    <input type="tel" id="phone" placeholder="รหัสประเทศ | หมายเลขโทรศัพท์" required><br><br>
+
+    <label for="firstname">ชื่อจริง</label><br>
+    <input type="text" id="firstname" placeholder="กรุณาป้อนชื่อจริงหรือชื่อแรกของคุณ" required><br><br>
+
+    <label for="lastname">นามสกุล</label><br>
+    <input type="text" id="lastname" placeholder="กรุณาป้อนนามสกุลของคุณ" required><br><br>
+
+    <label for="password">รหัสผ่าน</label><br>
+    <input type="password" id="password" placeholder="ป้อนรหัสผ่าน" required><br><br>
+
+    <label for="confirm">ยืนยันรหัสผ่าน</label><br>
+    <input type="password" id="confirm" placeholder="ป้อนรหัสผ่านอีกครั้ง" required><br><br>
+
+    <input type="checkbox" id="show">
+    <label for="show">แสดงรหัสผ่าน</label><br><br>
+
+    <p>เมื่อลงทะเบียน คุณตกลงที่จะปฏิบัติตาม <a href="#">ข้อกำหนดการใช้งาน</a> และ <a href="#">นโยบายความเป็นส่วนตัว</a> ของเรา</p>
+
+    <button type="submit">ลงทะเบียน</button>
+    <p>มีบัญชีอยู่แล้วใช่ไหม? <a href="index.html">เข้าสู่ระบบ</a></p>
+  </form>
+</body>
+</html>
